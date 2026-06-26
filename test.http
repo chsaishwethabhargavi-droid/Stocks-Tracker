@@ -1,0 +1,13 @@
+### Add Stock
+POST http://localhost:8080/portfolio
+Content-Type: application/json
+
+{
+  "stockName": "MSFT",
+  "shares": 15
+}
+
+###
+
+### Delete Stock
+DELETE http://localhost:8080/portfolio/4

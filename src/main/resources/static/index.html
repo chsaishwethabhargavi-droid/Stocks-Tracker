@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Finance Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>📈 Finance Dashboard</h1>
+
+<div class="dashboard-card">
+
+<h2>Add Stock</h2>
+
+<input
+type="text"
+id="stockName"
+placeholder="Stock Name">
+
+<input
+type="number"
+id="shares"
+placeholder="Shares">
+
+<button onclick="addStock()">
+Add Stock
+</button>
+
+</div>
+
+<div class="dashboard-card">
+
+<h2>Portfolio Value</h2>
+
+<p id="portfolioValue">
+Loading...
+</p>
+
+</div>
+
+<div class="dashboard-card">
+
+<h2>Top Gainers</h2>
+
+<ul id="gainersList"></ul>
+
+</div>
+
+<div class="dashboard-card">
+
+<h2>Search Stock</h2>
+
+<input
+type="text"
+id="searchStock"
+placeholder="Enter Stock Name">
+
+<button onclick="searchStock()">
+Search
+</button>
+
+<p id="searchResult"></p>
+
+</div>
+
+<div class="dashboard-card">
+
+<h2>Portfolio</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Stock</th>
+<th>Shares</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="portfolioTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
