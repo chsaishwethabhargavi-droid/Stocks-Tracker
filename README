@@ -1,0 +1,53 @@
+# 📈 Stock Portfolio Management Dashboard
+
+A full-stack Stock Portfolio Management System that allows users to efficiently track, manage, and analyze stock data with real-time CRUD operations and optimized search functionality.
+
+---
+
+## 🚀 Overview
+
+This project is a full-stack finance dashboard built to manage stock portfolios. It provides users with the ability to perform CRUD operations on stocks and search efficiently through stored stock data.
+
+The backend is powered by **Spring Boot REST APIs** integrated with **PostgreSQL** for reliable and persistent data storage.
+
+---
+
+## ✨ Key Features
+
+- ➕ Add new stocks to portfolio  
+- 📊 View complete stock portfolio dashboard  
+- ✏️ Update existing stock details  
+- ❌ Delete stocks from portfolio  
+- 🔍 Fast and efficient stock search functionality  
+- ⚡ Optimized data retrieval using Data Structures & Algorithms  
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** HTML / CSS / JavaScript / React *(update if different)*  
+- **Backend:** Spring Boot (Java)  
+- **Database:** PostgreSQL  
+- **API Architecture:** RESTful APIs  
+
+---
+
+## 🧠 Key Highlights
+
+- Designed and implemented **REST APIs using Spring Boot**
+- Integrated **PostgreSQL database** for persistent storage
+- Improved search performance using **efficient DSA-based optimization techniques**
+- Built a scalable backend architecture for portfolio management
+
+---
+
+## 📁 Project Structure
+stock-portfolio-dashboard/
+│── backend/
+│ ├── controllers/
+│ ├── services/
+│ ├── repositories/
+│ ├── models/
+│── frontend/
+│── database/
+│── README.md
